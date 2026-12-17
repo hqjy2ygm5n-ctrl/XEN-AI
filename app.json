@@ -1,0 +1,17 @@
+
+{
+  "expo": {
+    "name": "XEN AI",
+    "slug": "xen-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.xenai.assistant"
+    },
+    "android": {
+      "package": "com.xenai.assistant"
+    }
+  }
+}
